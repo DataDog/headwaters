@@ -19,5 +19,12 @@
   "devDependencies": {
     "@biomejs/biome": "^2.5.0",
     "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "storybook": {
+      "@storybook/core": {
+        ".": "^8.6.19"
+      }
+    }
   }
 }
